@@ -159,6 +159,99 @@ body{font-family:'DM Sans',sans-serif;letter-spacing:-.01em}
 }
 .navlinks,.btn{font-family:'DM Sans',sans-serif;font-weight:600;letter-spacing:-.01em}
 
+
+
+/* Responsive behaviour, interaction states and accessibility */
+html{scroll-behavior:smooth;scroll-padding-top:28px}
+a,button{-webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:3px solid #7fa6cc;outline-offset:4px;border-radius:5px}
+.navlinks a{position:relative;padding:8px 0;transition:color .2s ease}
+.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:2px;background:#6e94b8;transition:right .22s ease}
+.navlinks a:hover:after,.navlinks a:focus-visible:after{right:0}
+.btn{transition:transform .2s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease}
+.btn:active{transform:translateY(0) scale(.97)}
+.featured-project,.skill-card{transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}
+.upcoming-row{transition:background .2s ease,padding .2s ease}
+.portrait{transition:transform .35s ease,box-shadow .35s ease}
+.contact-actions .btn{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+@media(hover:hover) and (pointer:fine){
+ .featured-project:hover,.skill-card:hover{transform:translateY(-6px);border-color:#bfd1e2;box-shadow:0 18px 38px #20364d12}
+ .portrait-wrap:hover .portrait{transform:scale(1.025);box-shadow:0 16px 42px #253d5724}
+ .btn:hover{transform:translateY(-3px);box-shadow:0 8px 18px #20364d14}
+ .contact-actions .btn.email:hover{background:#29435f}
+ .contact-actions .btn.linkedin:hover{background:#dce9f5}
+ .contact-actions .btn.github:hover{background:#f3f7fb}
+ .upcoming-row:hover{background:#f6f9fc;padding-left:12px;padding-right:12px}
+}
+@media(max-width:960px){
+ .hero{grid-template-columns:minmax(0,1.15fr) minmax(230px,.85fr);gap:28px}
+ .hero h1.name-heading{font-size:clamp(38px,5.1vw,58px)}
+ .portrait-wrap{width:min(100%,300px)}
+ .featured-project{padding:25px}
+ .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ header.nav{position:relative;gap:18px}
+ .navlinks{max-width:none;gap:18px}
+ .hero{grid-template-columns:1fr;gap:28px}
+ .hero-copy{min-width:0}
+ .hero h1.name-heading{white-space:normal;font-size:clamp(38px,9vw,52px);overflow-wrap:anywhere}
+ .lead{max-width:58ch}
+ .actions{gap:10px;margin-top:28px}
+ .btn{min-height:46px;padding:11px 18px}
+ .focusline{display:grid;gap:12px}
+ .portrait-wrap{width:min(76%,290px)}
+ .section-head{margin-bottom:32px}
+ .featured-projects{gap:15px}
+ .featured-project{padding:23px}
+ .project-topline{flex-wrap:wrap}
+ .project-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .project-metrics.single{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .contact-actions{gap:10px}
+ .contact-actions .btn{flex:1 1 110px;min-width:0}
+ .footer{line-height:1.7}
+}
+@media(max-width:480px){
+ .wrap{width:calc(100% - 36px)}
+ header.nav{padding:16px 18px}
+ .brand{font-size:16px}
+ .navlinks{gap:13px;font-size:12px}
+ .hero{padding-top:52px}
+ .hero h1.name-heading{font-size:clamp(35px,10vw,44px)}
+ .lead{font-size:16px;line-height:1.7}
+ .actions .btn{flex:1 1 auto}
+ .focusline{font-size:11px}
+ .section{padding:58px 0}
+ .section h2{font-size:34px}
+ .featured-project h3{font-size:22px}
+ .project-metrics{gap:6px}
+ .project-metrics strong{font-size:21px}
+ .project-metrics span{font-size:11px}
+ .upcoming-row{gap:12px}
+ .upcoming-row h3{font-size:17px}
+ .upcoming-row p{font-size:13px}
+ .coming-soon{font-size:10px}
+ .skills-grid{grid-template-columns:1fr;gap:12px}
+ .skill-card{padding:23px;min-height:0}
+ .skill-card h3{margin-bottom:14px}
+ .contact{padding:58px 0}
+ .contact h2{font-size:38px}
+ .contact p{font-size:14px}
+ .footer{font-size:10px}
+}
+@media(max-width:360px){
+ .navlinks{gap:9px;font-size:11px}
+ .project-topline{font-size:10px}
+ .project-metrics{grid-template-columns:1fr 1fr}
+ .project-metrics>div:last-child:nth-child(3){grid-column:1/-1}
+ .upcoming-row{display:block}
+ .coming-soon{display:inline-block;margin-top:9px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
 </style>
 </head>
 <body>
