@@ -15,7 +15,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.7;letter-spacing:-.012em;font-size:17px}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(1120px,calc(100% - 64px));margin:0 auto}
-header.nav{height:82px;padding:0 max(32px,calc((100vw - 1120px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--bg)}
+header.nav{height:82px;padding:0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--bg)}
 .brand{font:700 23px "Montserrat",sans-serif;line-height:1;letter-spacing:-.075em;color:var(--ink);display:inline-flex;align-items:center}
 .brand span{color:var(--accent)!important}
 .navlinks{display:flex;gap:34px;color:#59656b;font-size:15px;font-weight:600}
@@ -88,7 +88,7 @@ a:focus-visible{outline:3px solid #6c9992;outline-offset:4px}
 @media(max-width:850px){.skills-grid{grid-template-columns:repeat(2,1fr)}.skill-card:nth-child(3){border-left:0;border-top:1px solid var(--line);padding-left:0}.skill-card:nth-child(4){border-top:1px solid var(--line)}}
 @media(max-width:700px){
  .wrap{width:calc(100% - 40px)}
- header.nav{height:70px;padding:0 20px}
+ header.nav{height:70px;padding:0}
  .navlinks{gap:17px;font-size:13px}
  .hero{padding:78px 0 55px;min-height:0}
  .hero h1{font-size:clamp(46px,10.5vw,62px);margin-bottom:23px}
